@@ -1,0 +1,1 @@
+a = "new work for my new friend"
